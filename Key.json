@@ -1,0 +1,94 @@
+{
+  "config": {
+    "maintenance": false,
+    "silentCheck": true,
+    "timezone": "Asia/Kolkata",
+    "broadcastEnabled": false,
+    "broadcastMessage": "🔥 New Season Update is Live! Check Telegram.",
+    "adminUrl": "https://t.me/RomanioMods1",
+    "tgBotToken": "8523399003:AAFUQAD6dXZxxUM0p8f-PzVVW8RuUk58ERA",
+    "tgChatId": "-10028934579684"
+  },
+  "security": {
+    "packageName": "com.dpmods",
+    "killOnMismatch": true
+  },
+  "ui": {
+    "title": "DPMods Panel",
+    "subtitle": "Premium External Mod",
+    "loginBtn": "Login",
+    "adminBtn": "Get Key",
+    "errorTitle": "Server Error",
+    "errorSub": "Cannot connect to authentication server.",
+    "enableParticles": true,
+    "particleColor1": "#000000",
+    "particleColor2": "#0000ff",
+    "socials": {
+      "telegram": true,
+      "youtube": true,
+      "instagram": true
+    }
+  },
+  "theme": {
+    "useCustom": true,
+    "background": "#050505",
+    "accent": "#00e5ff",
+    "text": "#ffffff",
+    "subText": "#aaaaaa"
+  },
+  "social_links": {
+    "telegram": "https://t.me/DPMods",
+    "youtube": "https://youtube.com/@DPMods",
+    "instagram": "https://instagram.com/dpmods_official"
+  },
+  "promo": {
+    "enabled": false,
+    "text": "🛒 BUY CHEAP KEYS - 50% OFF",
+    "url": "https://t.me/DP_Seller"
+  },
+  "update": {
+    "available": false,
+    "force": false,
+    "version": "3.0",
+    "url": "https://example.com/update.apk"
+  },
+  "blacklist": [
+    "BANNED_DEVICE_ID_1",
+    "BANNED_DEVICE_ID_2"
+  ],
+  "keys": {
+    "YT-ROMANIOMODS-KEYS-1DAY": {
+      "type": "duration",
+      "interval": "1d",
+      "notify": true,
+      "value": "1d",
+      "toast": "WELCOME TO ROMANIO BYPASS"
+    },
+    "RomanioMods11": {
+      "type": "duration",
+      "interval": "1d",
+      "notify": true,
+      "value": "1d",
+      "toast": "WELCOME TO ROMANIO BYPASS"
+    },
+    "KEY_9DM9": {
+      "type": "duration",
+      "interval": "1d",
+      "notify": true,
+      "value": "1d"
+    },
+    "ROMANIO_UCYJ": {
+      "type": "date",
+      "interval": "1d",
+      "notify": true,
+      "value": "1d"
+    },
+    "RomanioModff": {
+      "type": "duration",
+      "interval": "1d",
+      "notify": true,
+      "value": "",
+      "toast": "WELCOME TO ROMANIO BYPASS"
+    }
+  }
+}
